@@ -1,16 +1,14 @@
-# React + Vite
+## REACT Custom Hook that simplifies the process of fetching data from an API.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- In this project, I created a simple React application that shows product data from an online API. Instead of writing the same data-fetching code again and again, I created a custom React hook called useFetch.
 
-Currently, two official plugins are available:
+- The useFetch hook takes an API link as input. When the page loads, it sends a request to that link and tries to get data from the server. While the data is being fetched, it shows a loading message on the screen. If something goes wrong, like no internet connection or a failed request, it shows an error message.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- When the data is successfully received, the hook stores it and sends it back to the component that is using it. This keeps the main component clean and easy to read.
+  
+- The Products component uses the useFetch hook to get product information such as image, title, price, and description. It then displays all products in a grid layout. If a product image is missing or broken, a placeholder image is shown instead so the layout does not break.
+  
+- I also added simple styling to make the layout responsive and easy to view. The page title stays fixed at the top while scrolling, and loading or error messages appear in the center of the screen.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- DEPLOYMENT ON NETLIFY : https://jayantreactassignment3.netlify.app/
+- GITHUB REPOSITORY LINK : https://github.com/JayantDewangan/React-assignment
